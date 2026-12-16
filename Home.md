@@ -23,9 +23,10 @@ This Wiki documents the development process of the Student Information System, a
 
 - Day 1: Project planning and GitHub setup.
 - Day 2: Docker infrastructure and Bash automation.
-- Day 3: C++ application and PostgreSQL integration.
+- Day 3: C++ development and PostgreSQL integration.
 - Day 4: Automated testing, CI and documentation.
-- Day 5: Final verification, release and submission.
+- Day 5: Final testing and release preparation.
+- Day 6: Final submission.
 
 ## Project Resources
 
