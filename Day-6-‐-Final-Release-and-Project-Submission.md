@@ -18,8 +18,18 @@ The final stage focused on completing the remaining project requirements and pre
 
 All automated tests passed successfully. The final release is available on GitHub and the Docker image is available on Docker Hub.
 
-## Remaining Submission Tasks
+## Final Submission
 
-- Review the final submission requirements.
-- Prepare the final ZIP file.
-- Submit the completed project before the deadline.
+- Prepared and verified the final project ZIP file.
+- Submitted the ZIP file and GitHub repository link through Blackboard.
+- Successfully received and saved the official submission receipt.
+- Completed all Project Board tasks.
+- Confirmed that all eight GitHub issues are closed.
+
+**Submission Date:** December 18, 2026
+
+**Submission Time:** 17:26 (UTC+3)
+
+**Project Status:** Successfully submitted.
+
+The next stage is preparation for the live demonstration and project defense on December 22, 2026.
