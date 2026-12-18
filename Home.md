@@ -54,8 +54,21 @@ The project is a C++ command-line application integrated with PostgreSQL and dep
 
 ## Current Status
 
-Core development, automated testing, documentation, Docker Hub publication and the v1.0 release have been completed successfully.
+The Student Information System (SIS) project has been successfully completed and submitted.
 
-The develop branch has been merged into main, and the final GitHub Actions workflow has passed successfully.
+- All automated tests passed successfully.
+- The final v1.0 release is available on GitHub.
+- The Docker image is publicly available on Docker Hub.
+- All eight GitHub issues are closed.
+- All Project Board tasks are completed.
+- The final project ZIP file and GitHub repository link were submitted through Blackboard.
 
-Final submission preparation is in progress.
+**Submission Date:** December 18, 2026
+
+**Submission Time:** 17:26 (UTC+3)
+
+**Final Version:** v1.0
+
+**Project Status:** Successfully submitted.
+
+**Next Stage:** Live demonstration and project defense on December 22, 2026.
